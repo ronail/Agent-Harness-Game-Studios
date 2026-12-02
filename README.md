@@ -307,6 +307,7 @@ It tests the *framework*, never your game — game tests live in `tests/`.
 |------|---------|--------------|
 | `validate-commit.sh` | PreToolUse (Bash, PowerShell) | Checks for hardcoded values, TODO format, JSON validity, design doc sections — exits early if the command is not `git commit` |
 | `validate-push.sh` | PreToolUse (Bash, PowerShell) | Warns on pushes to protected branches, and on `git tag`, `git merge`, `gh release`, `butler push` and `steamcmd +run_app_build` — exits early for any other command |
+| `validate-pr.sh` | PreToolUse (Bash, PowerShell) | Blocks `gh pr create` when code (`src/`, `Assets/`, `Source/`) changed but nothing under `design/` did; add `no-doc-change` to the command for pure internal refactors. Wired for Claude Code, Codex and Antigravity — see `.agents/rules/doc-sync.md` |
 | `validate-read.sh` | PreToolUse (Read) | Refuses a whole-file read of a design doc over 40 KB and answers with its headings, so the retry reads one section (`features.read_guard`) |
 | `validate-write.sh` | PreToolUse (Write/Edit) | Warns, never blocks, when a write would break a rule the skills state: a file they never overwrite, the config guard, the prototype boundary, a localization freeze |
 | `validate-registry.sh` | PreToolUse (Write/Edit) | Warns when a write to the entity or TR-ID registry would delete or renumber an entry, or set a status its header does not list |
@@ -564,6 +565,8 @@ models per profile rather than per project, so `/start hermes` writes a
 project-local plan (`production/hermes-delegation.yaml` plus
 `production/hermes-profile-mapping.json`) that you paste into the profile you
 run the studio from.
+
+Hermes cannot enforce hooks from this repository, so the doc-sync gate is a convention there: follow `.agents/rules/doc-sync.md` (also summarised in `AGENTS.md`) before opening a PR.
 
 ## Optional: Hermes Model Routing
 

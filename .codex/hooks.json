@@ -41,6 +41,12 @@
             "command": "bash \"$(git rev-parse --show-toplevel)/.claude/hooks/validate-push.sh\"",
             "timeout": 10,
             "statusMessage": "Checking push policy"
+          },
+          {
+            "type": "command",
+            "command": "bash \"$(git rev-parse --show-toplevel)/.claude/hooks/validate-pr.sh\"",
+            "timeout": 10,
+            "statusMessage": "Checking doc sync"
           }
         ]
       }
