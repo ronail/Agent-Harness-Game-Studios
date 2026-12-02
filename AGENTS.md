@@ -52,4 +52,4 @@ instructions.
 
 ## Doc sync
 
-Changing game code (`src/`, `Assets/`, `Source/`) or UI, or opening a PR: make "update affected GDDs" the final task of the plan and follow `.agents/rules/doc-sync.md`. `gh pr create` is blocked when code changed but nothing under `design/` did; pure internal refactors add `no-doc-change` to the command.
+Changing game code (`src/`, `Assets/`, `Source/`) or UI, or opening a PR: make "update affected GDDs" the final task of the plan and follow `.agents/rules/doc-sync.md`. `gh pr create` is blocked (`.claude/hooks/validate-pr.sh`) when code changed but nothing under `design/` did; pure internal refactors add `no-doc-change` to the command.
