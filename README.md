@@ -566,7 +566,7 @@ project-local plan (`production/hermes-delegation.yaml` plus
 `production/hermes-profile-mapping.json`) that you paste into the profile you
 run the studio from.
 
-Hermes cannot enforce hooks from this repository, so the doc-sync gate is a convention there: follow `.agents/rules/doc-sync.md` (also summarised in `AGENTS.md`) before opening a PR.
+Hermes cannot enforce hooks from this repository, so the doc-sync gate is a convention there: follow `.agents/rules/doc-sync.md` before opening a PR.
 
 ## Optional: Hermes Model Routing
 
