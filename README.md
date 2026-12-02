@@ -276,8 +276,6 @@ src/                                # Game source code (Godot, Web). The code ro
 assets/                             # Art, audio, VFX, shaders, data files
 design/                             # The game brief, GDDs, narrative docs, level designs
 docs/                               # Technical documentation, ADRs, engine references
-  plans/                            # Implementation plans (e.g., team-management-plugin)
-  superpowers/specs/                # Design specs (e.g., team-management-plugin-design)
 tests/                              # Test suites (unit, integration, performance, playtest)
 tools/                              # Build and pipeline tools
 production/                         # Sprint plans, milestones, release tracking
