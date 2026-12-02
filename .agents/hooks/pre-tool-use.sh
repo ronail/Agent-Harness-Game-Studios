@@ -92,6 +92,23 @@ run_hook() {
 
 case "$TOOL" in
   Bash)
+    # doc-sync gate: `gh pr create` with code changes but no design/ doc changes.
+    # Code roots per .claude/docs/directory-structure.md (src/ Godot+Web, Assets/ Unity, Source/ Unreal).
+    # Escape hatch: put `no-doc-change` anywhere in the command (e.g. a trailing `# no-doc-change`).
+    case "$ARG1" in
+      *"gh pr create"*)
+        case "$ARG1" in
+          *no-doc-change*) ;;
+          *)
+            CHANGED=$(git diff --name-only origin/main...HEAD 2>/dev/null)
+            CODE=$(printf '%s\n' "$CHANGED" | grep -E '^(src|Assets|Source)/')
+            if [ -n "$CODE" ] && ! printf '%s\n' "$CHANGED" | grep -q '^design/'; then
+              deny "Doc-sync: code changed but no design/ docs (design/gdd/, design/game-brief.md) did: $(printf '%s\n' "$CODE" | head -3 | tr '\n' ' ')... Run rg over design/gdd/ for affected systems, update the GDDs, or add 'no-doc-change' to the command for pure internal refactors."
+            fi
+            ;;
+        esac
+        ;;
+    esac
     for script in .codex/hooks/guard-command.sh .claude/hooks/validate-commit.sh .claude/hooks/validate-push.sh; do
       [ -f "$script" ] || continue
       run_hook "$script"

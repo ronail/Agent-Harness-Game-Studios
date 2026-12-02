@@ -44,6 +44,16 @@ check "pre-tool deny malformed (fail closed)" 'Malformed hook payload' "$OUT"
 OUT=$(echo "{\"toolCall\":{\"name\":\"grep_search\",\"args\":{}},$WS}" | bash .agents/hooks/pre-tool-use.sh)
 check "pre-tool allow ungated tool" '"decision":"allow"' "$OUT"
 
+# doc-sync gate: code changed vs origin/main with no design/ change -> deny; no-doc-change -> allow.
+OUT=$(echo "{\"toolCall\":{\"name\":\"run_command\",\"args\":{\"CommandLine\":\"gh pr create --fill\"}},$WS}" | bash .agents/hooks/pre-tool-use.sh)
+if git diff --name-only origin/main...HEAD 2>/dev/null | grep -qE '^(src|Assets|Source)/' && ! git diff --name-only origin/main...HEAD | grep -q '^design/'; then
+  check "pre-tool deny gh pr create w/o docs" 'Doc-sync' "$OUT"
+  OUT=$(echo "{\"toolCall\":{\"name\":\"run_command\",\"args\":{\"CommandLine\":\"gh pr create --fill # no-doc-change\"}},$WS}" | bash .agents/hooks/pre-tool-use.sh)
+  check "pre-tool allow gh pr create no-doc-change" '"decision":"allow"' "$OUT"
+else
+  check "pre-tool gh pr create passes when no code-only diff" '"decision":"allow"' "$OUT"
+fi
+
 # PostToolUse always {}, Stop always allows stop.
 OUT=$(echo "{\"toolCall\":{\"name\":\"write_to_file\",\"args\":{\"TargetFile\":\"/tmp/x\",\"CodeContent\":\"hi\"}},$WS}" | bash .agents/hooks/post-tool-use.sh)
 check "post-tool outputs {}" '{}' "$OUT"

@@ -26,6 +26,7 @@ Brief description of what this PR does.
 - [ ] New agents or subagents include the Collaboration Protocol section
 - [ ] New skills follow the convention for the target agent
 - [ ] Reference docs are updated (agent roster, skills, hooks, and rules)
+- [ ] GDDs/design docs under `design/` are updated for any gameplay, AI, content, or UI behavior change. An omission may be explained only for internal refactors or bugfixes with zero such changes, never for new features: n/a because ...
 - [ ] Hooks use portable shell tooling and fail gracefully when optional dependencies are unavailable
 - [ ] Agent configuration, hook, and rule files pass their native syntax or validation checks
 - [ ] No hardcoded paths or platform-specific assumptions
