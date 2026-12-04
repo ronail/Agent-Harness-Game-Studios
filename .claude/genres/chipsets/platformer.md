@@ -10,9 +10,10 @@
 
 ## Feel
 
-- **forgiving-jump**: Late jumps off a ledge, early presses just before landing and clipped corners
-  still count. Why: a miss is the player's mistake, never the game's. Break it when: the person
-  wants exact, unforgiving jumps as the challenge.
+- **forgiving-jump**: Late jumps off a ledge (coyote time), early presses just before landing (jump
+  buffering) and clipped corners still count, each window a tunable value. Why: a miss is the
+  player's mistake, never the game's. Break it when: the person wants exact, unforgiving jumps as
+  the challenge.
 - **jump-control**: Hold the button to jump higher, tap it for a hop, and fall faster than you rise.
   Why: the player shapes every arc and lands soon enough to act again. Break it when: every jump is
   meant to be the same arc, as in a one-button game.
