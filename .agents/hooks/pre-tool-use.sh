@@ -92,7 +92,7 @@ run_hook() {
 
 case "$TOOL" in
   Bash)
-    for script in .codex/hooks/guard-command.sh .claude/hooks/validate-commit.sh .claude/hooks/validate-push.sh; do
+    for script in .codex/hooks/guard-command.sh .claude/hooks/validate-commit.sh .claude/hooks/validate-push.sh .claude/hooks/validate-pr.sh; do
       [ -f "$script" ] || continue
       run_hook "$script"
       [ $? -eq 2 ] && deny "$HOOK_ERR"
