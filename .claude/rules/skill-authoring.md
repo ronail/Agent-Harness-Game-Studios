@@ -86,6 +86,11 @@ Two further gate rules:
 - **A gate you have not watched fail is not a gate.** Break the thing it guards,
   confirm it fails, then restore it.
 
+## Descriptions need information scent
+
+A skill's or agent's `description:` is what a reader routes on. From it alone,
+they must be able to predict when to pick this one over its neighbors.
+
 ## The test to apply
 
 Before shipping a skill or gate, ask: **if this step silently did not run, what

@@ -185,6 +185,7 @@ make actions feel consequential. Every high-stakes event should have at least on
 | Impact Type | Duration (ms) | Effect Description | Configurable? |
 |-------------|--------------|-------------------|---------------|
 | Hit-stop (freeze frames) | [e.g., 80ms] | [Freeze both objects on contact] | Yes |
+| Impact frame | [e.g., 33ms, 2 frames at 60fps] | [High-contrast frame on contact; subject to the flash limit in accessibility requirements] | Yes |
 | Screen shake | [e.g., 150ms] | [Directional, decaying] | Yes |
 | Camera impact | | | |
 | Controller rumble | | | |
