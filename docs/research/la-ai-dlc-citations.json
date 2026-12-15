@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+      "title": "Anthropic: Define success criteria and build evaluations",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "More questions with slightly lower signal automated grading is better than fewer questions with high-quality human hand-graded evals",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "title": "OpenAI: Evaluation best practices",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Generative AI is variable. Models sometimes produce different output from the same input, which makes traditional software testing methods insufficient for AI architectures",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey",
+      "title": "Steamworks: Content Survey (generative AI disclosure)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "in the Content Survey, you'll need to tell us what kind of guardrails you're putting on your AI to ensure it's not generating illegal content",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "title": "Anthropic: Demystifying evals for AI agents",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Non-deterministic More expensive than code Requires calibration with human graders for accuracy",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/prod-monitoring-advanced-operations.html",
+      "title": "AWS Prescriptive Guidance: Advanced operations for generative AI applications in production",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "If any critical metric degrades, traffic is immediately and automatically rolled back to the previous stable version",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.3/manual/content-update-builds-overview.html",
+      "title": "Unity Addressables 2.3: Content update builds overview",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "When you distribute content remotely, you can make content changes without needing to rebuild and republish your entire application",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.getunleash.io/blog/operational-kill-switches-production",
+      "title": "Unleash: Feature flags for running production (kill switches)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Every external call on a critical path should have its own switch, with a pre-approved fallback",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection",
+      "title": "OWASP GenAI: LLM01:2026 Prompt Injection",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "LLMs make no architectural distinction between “instructions” and “data” (both are tokens on the same stream)",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://arxiv.org/html/2610.13823v1",
+      "title": "Same Query, Different Answer: Run-to-Run Variance in Semantic Query Processing (arXiv 2610.13823)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "At temperature 0, between 0.07% and 10.2% of rows change their operator output over five executions",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://launchdarkly.com/blog/why-ai-model-deployments-break-standard-cicd",
+      "title": "LaunchDarkly: Why AI deployment breaks standard CI/CD",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "An LLM's outputs change with prompt configuration, context length, and model version",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://cloud.ibm.com/docs/app-configuration?topic=app-configuration-ac-guarded-rollout",
+      "title": "IBM Cloud: Configuring guarded rollout (auto rollback)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "App Configuration rolls back the rollout to 0% automatically if you have enabled the Auto rollback toggle",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://developers.openai.com/api/docs/guides/moderation.md",
+      "title": "OpenAI: Moderation guide",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Use the results to enforce your application's policy, such as filtering content, routing a request for review",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection",
+      "title": "Microsoft Learn: Prompt Shields (jailbreak detection)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Prompt Shields detect attempts to manipulate your model's behavior through adversarial inputs",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions",
+      "title": "Anthropic: Model IDs and versioning",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "For the 4.6 generation and later, the dateless ID is the canonical model ID for that release. It maps to a single, fixed model snapshot. Anthropic does not update the weights or configuration of an existing model ID.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://developers.openai.com/api/docs/pricing.md",
+      "title": "OpenAI API: Pricing",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Standard pricing data",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://arxiv.org/abs/2402.12393",
+      "title": "On Automating Video Game Regression Testing by Planning and Learning (arXiv 2402.12393)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "The basic idea is to generate detailed gameplay logs and apply action model learning to obtain a formal model",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://partner.steamgames.com/doc/store/application/dlc",
+      "title": "Steamworks: Downloadable Content (DLC)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Steam automatically updates the content when a patch is available and installs the content when the user installs the game",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://www.esrb.org/faqs",
+      "title": "ESRB: Frequently Asked Questions",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Some raters are also required to play-test games post-release to ensure that complete and accurate content disclosure was provided to ESRB",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+      "title": "European Commission: Transparency obligations under Article 50 of the AI Act",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Providers must also ensure that the outputs of their generative AI systems are marked with effective, reliable, robust and interoperable machine-readable marks that enable the outputs to be detected as generated or manipulated by AI systems.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://arxiv.org/abs/2512.00560",
+      "title": "SAGE: Semantic-Aware Gray-Box Game Regression Testing with LLMs (arXiv 2512.00560)",
+      "accessed": "2026-12-14",
+      "quotes": [
+        {
+          "text": "Across all environments, SAGE achieves superior bug detection with significantly lower execution cost, while demonstrating strong adaptability to version updates.",
+          "added": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}
