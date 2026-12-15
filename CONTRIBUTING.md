@@ -78,6 +78,25 @@ and exits cleanly.
 Include a brief note in your PR description describing what you tested and
 what the output looked like.
 
+### Changes to the story lifecycle or config resolution
+
+`verification/` holds TLA+ models of the story lifecycle and of
+`resolve_setting()`, with the invariants they claim spelled out as machine-checked
+propositions rather than prose. Nothing needs them at runtime and Java is not a
+framework dependency — they are run by hand.
+
+If you change the story-status rules, or either table that `resolve_setting()`
+reads in `.claude/hooks/yaml-helper.sh`, run:
+
+```bash
+bash verification/tla/run-tlc.sh --check --selftest
+```
+
+`--check` fails when the generated rigor table no longer matches
+`yaml-helper.sh` (regenerate with `verification/tla/generate-rigor-table.sh`),
+and `--selftest` proves the invariants can still fail. See
+`verification/README.md` for what the models do and do not claim.
+
 ## Commit Format
 
 Use [Conventional Commits](https://www.conventionalcommits.org/):
